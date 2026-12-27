@@ -18,6 +18,8 @@
 <br/>
 
 ![License](https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge)
+[![官网](https://img.shields.io/badge/官网-awesome--chenhansheng--skill-181717?style=for-the-badge&logo=github&logoColor=white)](https://yan-stone-computer.github.io/awesome-chenhansheng-skill/)
+[![配套 APP](https://img.shields.io/badge/配套%20APP-陈汉升%20v4.1.0-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://yan-stone-computer.github.io/awesome-chenhansheng-skill/#download)
 ![Type](https://img.shields.io/badge/Type-WorkBuddy%20Skill-green.svg?style=for-the-badge)
 ![Source](https://img.shields.io/badge/Source-342万字-red.svg?style=for-the-badge)
 ![Dimensions](https://img.shields.io/badge/Dimensions-45-orange.svg?style=for-the-badge)
@@ -27,6 +29,41 @@
 <br/><br/>
 
 </div>
+
+---
+
+## 📱 配套 APP：陈汉升 · 智能体对话 APP
+
+> **🌐 官网**：<https://yan-stone-computer.github.io/awesome-chenhansheng-skill/>  
+> **📦 下载**：[直链 APK（v4.1.0 · 9 MB）](https://github.com/yan-stone-computer/awesome-chenhansheng-skill/raw/main/download/ChenHanshen_v4.1.0.apk) · [百度网盘（提取码 `t4fb`）](https://pan.baidu.com/s/1qBZf9LpIVY7sBzOd0Q7AWg?pwd=t4fb)
+
+> 原 `awesome-chenhansheng-app` 仓库已合并到本仓库：**APP 官网与安卓安装包由本仓库统一托管**，旧官网地址自动跳转到新官网。
+
+<div align="center">
+  <a href="https://yan-stone-computer.github.io/awesome-chenhansheng-skill/"><img src="images/app-screenshot.jpg" width="260" alt="陈汉升 APP 界面实拍" style="border-radius: 28px;" /></a>
+  <br/>
+  <sub>APP 真机界面 · 深色鎏金主题 · 官网与安装包都在本仓库</sub>
+</div>
+
+**把《我真没想重生啊》里的陈汉升装进你的手机** —— 原生安卓 AI 角色扮演应用（Kotlin 2.0 · Material 3）：
+
+| | 特性 | 说明 |
+|---|---|---|
+| 🗣️ | **陈汉升人格对话** | 口头禅、笑声、见人下菜的语气、江湖智慧，深度还原角色；人格蒸馏自本仓库的 45 个维度技能库 |
+| 🖼️ | **多引擎识图** | 截图 / 照片 / 表情包都能看；内置免费引擎（国内直连、零配置），多引擎自动切换 + 本地离线 OCR 兜底 |
+| 🎨 | **AI 生图** | 输入栏魔法棒一键生图；内置免费引擎（国内直连、零配置） |
+| 🧠 | **剧情知识库** | 内置《我真没想重生啊》1000+ 章全文索引，聊到任何情节都对得上原著 |
+| 🗣️ | **会话记忆** | 记得你说过的事、正在烦的事，下次接着聊；清空对话记忆同步清零 |
+| 🔒 | **Key 只存本机** | DeepSeek Key 仅保存在手机本地，不内置、不上传、不共享 |
+| 📱 | **纯原生 APP** | Kotlin + Material 3 + RecyclerView + OkHttp，非网页套壳，启动快、手感顺 |
+
+**使用三步：**
+
+1. **下载 APK**：用手机自带浏览器打开[官网](https://yan-stone-computer.github.io/awesome-chenhansheng-skill/)点「直链下载 APK」（QQ/微信内置浏览器可能把 APK 误存为 `.txt`，请用手机自带浏览器或长按选「在浏览器打开」），也可从[百度网盘](https://pan.baidu.com/s/1qBZf9LpIVY7sBzOd0Q7AWg?pwd=t4fb)（提取码 `t4fb`）下载
+2. **填入你的 Key**：首次打开自动弹出设置，只需填 DeepSeek Key（必填）开聊；识图、生图已内置免费引擎，零配置直接用
+3. **开唠**：感情、饭局、职场、被欺负了——跟汉升直说；发图也行，他眼神好使
+
+> 平台：Android 8.0+ · 版本 v4.1.0 · 约 9 MB · 无内置 Key。APP 本体为独立 Kotlin 工程（源码不在本仓库）；本仓库托管其**官网落地页**与**安装包镜像**，并继续维护技能库。官网源码即根目录 [`index.html`](index.html)，下载资源在 [`download/`](download/)。
 
 ---
 
@@ -474,15 +511,21 @@ configs/
 ## 📂 仓库结构
 
 ```
-awesome-chen-hansheng/
+awesome-chenhansheng-skill/
+│
+├── index.html                # 陈汉升 APP 官网（GitHub Pages 首页）
+├── favicon* / icon-* / apple-touch-icon.png   # 官网图标
+├── .nojekyll                 # GitHub Pages 原样发布
+├── download/
+│   └── ChenHanshen_v4.1.0.apk # 安卓安装包镜像（v4.1.0 · 9 MB）
 │
 ├── SKILL.md                  # 技能主文件（772 行 · 58KB · 45 个维度）
-├── README.md                 # 本文档（含全智能体配置指南）
+├── README.md                 # 本文档（技能说明 + APP 官网/下载 + 全智能体配置指南）
 ├── LICENSE                   # MIT
 ├── .gitignore
 ├── .gitattributes            # 统一文本换行
 │
-├── configs/                  # 🆕 全智能体配置文件
+├── configs/                  # 全智能体配置文件
 │   ├── claude-code/          # Claude Code（Agent Skills 标准）
 │   ├── cursor/               # Cursor（.mdc 规则）
 │   ├── opencode/             # OpenCode（AGENTS.md）
@@ -497,8 +540,11 @@ awesome-chen-hansheng/
 │   ├── text-tone-atlas.md    # 句法、用词、语气切换与 AI 腔避雷
 │   └── text-tone-examples.md # 12 组跨场景合成文字语气标定样例
 │
-├── images/                   # AI 生成的主题插图
-│   ├── cover.png             # 封面 · 黄昏城市天际线
+├── images/
+│   ├── app-cover.jpg         # APP 官网封面 / og:image
+│   ├── app-screenshot.jpg    # APP 真机界面截图（官网）
+│   ├── skill-cover.jpg       # 官网「开源技能库」展示图
+│   ├── cover.png             # 技能库封面 · 黄昏城市天际线
 │   ├── social-skills.png     # 为人处世 · 中式饭局
 │   ├── romance.png           # 恋爱技巧 · 月光剪影
 │   └── language-style.png    # 语言风格 · 茶室倾听与语气
