@@ -2,388 +2,459 @@
 <html lang="zh-CN">
 <head>
 <meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>陈汉升 · 重生之人生导师 | 智能体对话 APP</title>
-<meta name="description" content="和《我真没想重生啊》男主陈汉升唠嗑的原生安卓 APP。人情世故、恋爱技巧、职场江湖，啥都能聊；发图识图，多引擎自动切换 + 本地离线 OCR 兜底。" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>陈英俊 · 重生之人生导师 — 把 342 万字，装进手机与桌面</title>
+<meta name="description" content="陈英俊 · 智能体对话 APP（Android / Windows）与 45 维人格技能库。把《我真没想重生啊》342 万字蒸馏成 45 个可执行的人际判断维度；文字语气契约内嵌，并融合 Humanizer 去 AI 味规则；识图、生图、1000+ 章剧情知识库、会话记忆。官网可在线翻开整本 SKILL.md 并直接试聊。" />
+<meta name="theme-color" content="#0c0a09" />
+<link rel="canonical" href="https://yan-stone-computer.github.io/awesome-chenhansheng-skill/" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="陈英俊 · 重生之人生导师 — 把 342 万字，装进手机与桌面" />
+<meta property="og:description" content="35 岁的灵魂，18 岁的皮囊。45 个可执行判断维度 + 文字语气契约，Android / Windows 双端，SKILL.md 完整内嵌。" />
+<meta property="og:image" content="https://yan-stone-computer.github.io/awesome-chenhansheng-skill/images/app-cover.jpg" />
+<meta property="og:url" content="https://yan-stone-computer.github.io/awesome-chenhansheng-skill/" />
+<meta name="twitter:card" content="summary_large_image" />
 <link rel="icon" type="image/svg+xml" href="favicon.svg" />
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
 <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png" />
 <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
-<meta property="og:title" content="陈汉升 · 重生之人生导师" />
-<meta property="og:description" content="和《我真没想重生啊》男主陈汉升唠嗑的原生安卓 AI 应用" />
-<meta property="og:image" content="images/app-cover.jpg" />
-<meta name="theme-color" content="#0d1512" />
-<style>
-  :root {
-    --bg: #0d1512;
-    --bg2: #12201a;
-    --surface: #17231d;
-    --line: rgba(212,175,55,.16);
-    --gold: #d4af37;
-    --gold-soft: #e9cf7a;
-    --text: #efe8d8;
-    --dim: #9aa89e;
-    --faint: #6b7a70;
-  }
-  * { margin:0; padding:0; box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
-  html { scroll-behavior: smooth; }
-  body {
-    font-family: "PingFang SC","HarmonyOS Sans SC","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif;
-    background:
-      radial-gradient(110% 70% at 50% -10%, #1a2b21 0%, var(--bg) 55%),
-      var(--bg);
-    color: var(--text);
-    -webkit-font-smoothing: antialiased;
-    overflow-x: hidden;
-  }
-  a { color: inherit; text-decoration: none; }
-  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
-
-  /* ---------- 顶栏 ---------- */
-  header.nav {
-    position: sticky; top: 0; z-index: 50;
-    background: rgba(13,21,18,.75);
-    backdrop-filter: blur(16px);
-    border-bottom: 1px solid var(--line);
-  }
-  .nav-inner { display:flex; align-items:center; justify-content:space-between; height:64px; }
-  .brand { display:flex; align-items:center; gap:10px; font-weight:700; letter-spacing:1px; }
-  .brand .seal {
-    width:36px; height:36px; border-radius:11px; display:flex; align-items:center; justify-content:center;
-    background: linear-gradient(145deg,#e0b73f,#9a7a1c); color:#141c17; font-size:18px; font-family:serif;
-    box-shadow: 0 3px 12px rgba(212,175,55,.3);
-  }
-  .nav-links { display:flex; gap:28px; font-size:14px; color:var(--dim); }
-  .nav-links a:hover { color:var(--gold-soft); }
-  .nav-dl {
-    background: linear-gradient(135deg,#d9b13c,#b8932a); color:#171d19; font-weight:700;
-    padding:9px 18px; border-radius:22px; font-size:14px; transition: transform .15s, box-shadow .2s;
-    box-shadow: 0 4px 16px rgba(212,175,55,.3);
-  }
-  .nav-dl:hover { transform: translateY(-1px); box-shadow: 0 6px 20px rgba(212,175,55,.42); }
-  @media (max-width: 640px) { .nav-links { display:none; } }
-
-  /* ---------- Hero ---------- */
-  section.hero { padding: 84px 0 70px; text-align:center; position:relative; }
-  .hero::before {
-    content:""; position:absolute; left:50%; top:0; transform:translateX(-50%);
-    width:520px; height:520px; border-radius:50%;
-    background: radial-gradient(circle, rgba(212,175,55,.10) 0%, transparent 62%);
-    pointer-events:none;
-  }
-  .hero-cover {
-    width: 118px; height: 118px; margin: 0 auto 26px; padding:5px; border-radius:30px;
-    background: linear-gradient(160deg, rgba(212,175,55,.55), rgba(212,175,55,.08) 65%);
-    box-shadow: 0 20px 60px rgba(0,0,0,.55);
-  }
-  .hero-cover img { width:100%; height:100%; border-radius:25px; object-fit:cover; display:block; }
-  .hero h1 {
-    font-size: clamp(40px, 8vw, 60px); font-weight:800; letter-spacing: 6px;
-    color: var(--gold-soft); text-shadow: 0 0 40px rgba(212,175,55,.35);
-  }
-  .hero .sub { margin-top:14px; font-size:17px; color:var(--dim); letter-spacing:1px; }
-  .hero .desc { margin:18px auto 0; max-width:620px; font-size:15px; line-height:1.9; color:var(--faint); }
-  .hero-btns { margin-top:34px; display:flex; gap:14px; justify-content:center; flex-wrap:wrap; }
-  .btn {
-    display:inline-flex; align-items:center; gap:8px;
-    padding: 14px 30px; border-radius: 30px; font-size:16px; font-weight:700;
-    transition: transform .15s, box-shadow .2s;
-  }
-  .btn-primary {
-    background: linear-gradient(135deg,#d9b13c,#b8932a); color:#171d19;
-    box-shadow: 0 8px 26px rgba(212,175,55,.35);
-  }
-  .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 12px 32px rgba(212,175,55,.5); }
-  .btn-ghost { border:1px solid var(--line); color:var(--gold-soft); background:rgba(212,175,55,.05); }
-  .btn-ghost:hover { background:rgba(212,175,55,.12); }
-  .btn svg { width:17px; height:17px; stroke:currentColor; stroke-width:2.2; fill:none; stroke-linecap:round; stroke-linejoin:round; }
-  .oss-info .repo svg { width:15px; height:15px; fill:var(--gold-soft); }
-  .hero-meta { margin-top:22px; font-size:12.5px; color:var(--faint); }
-  .hero-meta b { color:var(--dim); font-weight:600; }
-
-  /* ---------- 特性 ---------- */
-  section.features { padding: 70px 0 50px; }
-  .sec-title { text-align:center; font-size:clamp(26px,4vw,34px); font-weight:800; letter-spacing:2px; color:var(--gold-soft); }
-  .sec-sub { text-align:center; margin-top:10px; color:var(--faint); font-size:14px; }
-  .cards { display:grid; grid-template-columns: repeat(auto-fit, minmax(240px,1fr)); gap:18px; margin-top:44px; }
-  .card {
-    background: linear-gradient(170deg, var(--surface), rgba(23,35,29,.6));
-    border:1px solid var(--line); border-radius:18px; padding:26px 22px;
-    transition: transform .2s, border-color .2s;
-  }
-  .card:hover { transform: translateY(-4px); border-color: rgba(212,175,55,.4); }
-  .card .ico {
-    width:48px; height:48px; border-radius:14px; display:flex; align-items:center; justify-content:center;
-    background: rgba(212,175,55,.12); margin-bottom:16px;
-  }
-  .card .ico svg { width:24px; height:24px; stroke:var(--gold-soft); stroke-width:1.8; fill:none; stroke-linecap:round; stroke-linejoin:round; }
-  .card h3 { font-size:16.5px; margin-bottom:8px; color:var(--text); }
-  .card p { font-size:13.5px; line-height:1.8; color:var(--dim); }
-
-  /* ---------- 截图 ---------- */
-  section.screenshot { padding: 40px 0 70px; }
-  .phone {
-    width: 300px; margin: 44px auto 0; padding: 12px;
-    border-radius: 42px; border:1px solid var(--line);
-    background: linear-gradient(165deg, #1d2b23, #0f1a15);
-    box-shadow: 0 40px 100px rgba(0,0,0,.6), 0 0 0 1px rgba(212,175,55,.08);
-    position: relative;
-  }
-  .phone::before {
-    content:""; position:absolute; left:50%; top:22px; transform:translateX(-50%);
-    width:84px; height:5px; border-radius:3px; background:rgba(255,255,255,.14); z-index:2;
-  }
-  .phone img { width:100%; border-radius:30px; display:block; box-shadow: inset 0 0 30px rgba(0,0,0,.4); }
-  .phone .cap { text-align:center; margin-top:14px; color:var(--faint); font-size:12.5px; letter-spacing:1px; }
-
-  /* ---------- 开源技能 ---------- */
-  section.opensource { padding: 30px 0 70px; }
-  .oss-card {
-    max-width: 860px; margin: 42px auto 0;
-    background: linear-gradient(170deg, var(--surface), rgba(23,35,29,.6));
-    border:1px solid var(--line); border-radius:22px;
-    display:grid; grid-template-columns: 1fr 1fr; gap:0; overflow:hidden;
-  }
-  .oss-shot { border-right:1px solid var(--line); }
-  .oss-shot img { width:100%; height:100%; object-fit:cover; display:block; min-height:280px; }
-  .oss-info { padding: 30px 26px; display:flex; flex-direction:column; justify-content:center; }
-  .oss-info .repo {
-    display:inline-flex; align-items:center; gap:8px;
-    font-size:13px; color:var(--gold-soft); border:1px solid var(--line);
-    padding:6px 14px; border-radius:20px; width:fit-content; margin-bottom:16px;
-    background: rgba(212,175,55,.06);
-  }
-  .oss-info h3 { font-size:19px; margin-bottom:12px; color:var(--text); }
-  .oss-info p { font-size:13.5px; line-height:1.9; color:var(--dim); margin-bottom:20px; }
-  @media (max-width: 700px) {
-    .oss-card { grid-template-columns: 1fr; }
-    .oss-shot { border-right:none; border-bottom:1px solid var(--line); }
-    .oss-shot img { min-height:200px; }
-  }
-
-  /* ---------- 下载 ---------- */
-  section.download { padding: 60px 0 80px; }
-  .dl-card {
-    max-width: 720px; margin: 44px auto 0;
-    background: linear-gradient(170deg, var(--surface), rgba(23,35,29,.65));
-    border:1px solid var(--line); border-radius:22px; padding: 34px 30px;
-    text-align:center;
-  }
-  .dl-card .apk-name { font-size:20px; font-weight:700; color:var(--gold-soft); }
-  .dl-tags { display:flex; gap:10px; justify-content:center; flex-wrap:wrap; margin:16px 0 22px; }
-  .dl-tags span {
-    font-size:12px; color:var(--dim); border:1px solid var(--line);
-    padding:5px 12px; border-radius:16px; background:rgba(212,175,55,.05);
-  }
-  .dl-btn {
-    display:inline-block; padding:16px 44px; border-radius:32px; font-size:17px; font-weight:800;
-    background: linear-gradient(135deg,#d9b13c,#b8932a); color:#171d19;
-    box-shadow: 0 10px 30px rgba(212,175,55,.38);
-    transition: transform .15s, box-shadow .2s;
-  }
-  .dl-btn:hover { transform: translateY(-2px) scale(1.02); box-shadow: 0 14px 38px rgba(212,175,55,.5); }
-  .dl-note { margin-top:14px; font-size:12px; color:var(--faint); }
-
-  /* 使用步骤 */
-  .steps { display:grid; grid-template-columns: repeat(auto-fit, minmax(200px,1fr)); gap:14px; margin-top:36px; text-align:left; }
-  .step { background: rgba(212,175,55,.04); border:1px solid var(--line); border-radius:14px; padding:16px; }
-  .step b { display:flex; align-items:center; gap:8px; color:var(--gold-soft); font-size:14px; margin-bottom:6px; }
-  .step b i { font-style:normal; color:#171d19; background:var(--gold); border-radius:50%; width:20px; height:20px; display:inline-flex; align-items:center; justify-content:center; font-size:12px; font-weight:800; }
-  .step p { font-size:12.5px; color:var(--dim); line-height:1.7; }
-
-  footer { border-top:1px solid var(--line); padding: 26px 0 34px; text-align:center; color:var(--faint); font-size:12.5px; line-height:2; }
-  footer b { color:var(--dim); }
-</style>
+<link rel="stylesheet" href="assets/css/site.css" />
 </head>
-<body>
+<body id="top">
+<a class="skip-link" href="#story">跳到正文</a>
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
 
-<header class="nav">
+<!-- ======================= NAV ======================= -->
+<header class="site-nav" id="siteNav">
   <div class="wrap nav-inner">
-    <div class="brand"><span class="seal">陈</span>陈汉升</div>
-    <nav class="nav-links">
-      <a href="#features">为什么聊</a>
-      <a href="#screenshot">界面预览</a>
-      <a href="#opensource">开源</a>
+    <a class="brand" href="#top" aria-label="陈英俊 · 重生之人生导师 首页">
+      <span class="seal seal-img" aria-hidden="true"><img src="images/avatar.jpg" alt="" width="38" height="38" /></span>
+      <span class="brand-copy">
+        <span class="brand-name">陈英俊</span>
+        <span class="brand-sub">重生之人生导师 · Nexcore</span>
+      </span>
+    </a>
+    <nav class="nav-links" aria-label="主导航">
+      <a href="#story">故事</a>
+      <a href="#skill">45 维技能</a>
+      <a href="#voice">试一句</a>
+      <a href="#chat">在线试聊</a>
       <a href="#download">下载</a>
     </nav>
-    <a class="nav-dl" href="#download">立即下载</a>
+    <div class="nav-actions">
+      <a class="nav-icon-link" href="https://github.com/yan-stone-computer/awesome-chenhansheng-skill" target="_blank" rel="noopener" aria-label="GitHub 仓库">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.2-6-2.7M15 22v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.2-3.2 4.3 4.3 0 0 0-.1-3.2s-1.4-.4-4.5 1.7a15.5 15.5 0 0 0-8.4 0C2.7 2.2 1.3 2.6 1.3 2.6a4.3 4.3 0 0 0-.1 3.2A4.6 4.6 0 0 0 0 9c0 4.5 2.7 5.8 5.5 6-.5.5-.5 1-.5 1.8V22"/></svg>
+      </a>
+      <a class="btn btn-gold btn-sm" href="#download">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+        下载 APP
+      </a>
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="打开导航菜单" aria-expanded="false" aria-controls="mobileMenu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </div>
   </div>
 </header>
+<div class="mobile-menu" id="mobileMenu" hidden>
+  <a href="#story">故事 <span aria-hidden="true">01</span></a>
+  <a href="#craft">蒸馏 <span aria-hidden="true">02</span></a>
+  <a href="#skill">45 维技能 <span aria-hidden="true">03</span></a>
+  <a href="#voice">试一句 <span aria-hidden="true">04</span></a>
+  <a href="#download">下载 · 手机 / 桌面 <span aria-hidden="true">05</span></a>
+  <a href="#chat">在线试聊 <span aria-hidden="true">↗</span></a>
+  <a href="https://github.com/yan-stone-computer/awesome-chenhansheng-skill" target="_blank" rel="noopener">GitHub 仓库 <span aria-hidden="true">↗</span></a>
+  <a class="btn btn-gold menu-cta" href="#download">下载 APP</a>
+</div>
 
-<!-- Hero -->
-<section class="hero">
-  <div class="wrap">
-    <div class="hero-cover"><img src="images/app-cover.jpg" alt="我真没想重生啊" onerror="this.style.display='none'"/></div>
-    <h1>陈汉升</h1>
-    <div class="sub">重生之人生导师 · 和你唠嗑的 AI 老油条</div>
-    <p class="desc">
-      35 岁成功商人的灵魂，18 岁大学生的皮囊。人情世故、恋爱技巧、职场江湖、饭局酒桌——
-      把《我真没想重生啊》里那个陈汉升，装进你的手机里。有事儿直说，他给你掰扯。
-    </p>
-    <div class="hero-btns">
-      <a class="btn btn-primary" href="https://pan.baidu.com/s/1qBZf9LpIVY7sBzOd0Q7AWg?pwd=t4fb" target="_blank" rel="noopener">下载安卓 APP</a>
-      <a class="btn btn-ghost" href="#screenshot">看看界面</a>
-    </div>
-    <div class="hero-meta">原生安卓 · <b>v4.1.0</b> · Android 8.0+ · 9MB · 内置 1000+ 章剧情知识库 · 会话记忆 · 生图/识图零配置</div>
-  </div>
-</section>
-
-<!-- 特性 -->
-<section class="features" id="features">
-  <div class="wrap">
-    <div class="sec-title">为什么跟汉升聊</div>
-    <div class="sec-sub">不是冷冰冰的机器人，是懂人情世故的老江湖</div>
-    <div class="cards">
-      <div class="card">
-        <div class="ico">
-          <svg viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
-        </div>
-        <h3>陈汉升人格</h3>
-        <p>口头禅、笑声、见人下菜的语气、江湖智慧——深度还原角色，跟你称兄道弟，不是"AI 分析"。</p>
-      </div>
-      <div class="card">
-        <div class="ico">
-          <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
-        </div>
-        <h3>发图识图</h3>
-        <p>截图、照片、表情包都能看。Agnes 视觉模型驱动，连不上时自动切智谱国内引擎，不怕网络。</p>
-      </div>
-      <div class="card">
-        <div class="ico">
-          <svg viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
-        </div>
-        <h3>纯原生 APP</h3>
-        <p>Kotlin + Material 3 原生开发，不是网页套壳。启动快、手感顺、省电省流量。</p>
-      </div>
-      <div class="card">
-        <div class="ico">
-          <svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
-        </div>
-        <h3>1000+ 章剧情知识库</h3>
-        <p>内置小说《我真没想重生啊》全文索引——聊到沈幼楚、萧容鱼、任何情节细节，他都能对得上原著。</p>
-      </div>
-      <div class="card">
-        <div class="ico">
-          <svg viewBox="0 0 24 24"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
-        </div>
-        <h3>会话记忆</h3>
-        <p>记得你说过的事、正在烦的事，下次接着聊像真哥们。清空对话，记忆同步清零。</p>
-      </div>
-      <div class="card">
-        <div class="ico">
-          <svg viewBox="0 0 24 24"><path d="M15 4V2M15 10V8M11 6H9M21 6H19M12.5 14.5L18 9M18 5L22 1L20 4L17 7L13 11L5 19L4 20L8 16"/></svg>
-        </div>
-        <h3>AI 生图</h3>
-        <p>一句话让汉升给你画张图——输入栏魔法棒一键创作，内置免费引擎，开箱即用。</p>
-      </div>
-      <div class="card">
-        <div class="ico">
-          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
-        </div>
-        <h3>识图 / 生图零配置</h3>
-        <p>已内置国内直连免费引擎（智谱）：发图识图、魔法棒生图开箱即用，不用填任何 Key、不用开 VPN，网络再差也有得用。</p>
-      </div>
-      <div class="card">
-        <div class="ico">
-          <svg viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
-        </div>
-        <h3>Key 只存本机</h3>
-        <p>填你自己的 DeepSeek Key，只保存在手机本地，不内置、不上传、不共享。聊天记录也只在本地。</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- 截图 -->
-<section class="screenshot" id="screenshot">
-  <div class="wrap">
-    <div class="sec-title">界面预览</div>
-    <div class="sec-sub">深色鎏金 · 聊天即江湖</div>
-    <div class="phone">
-      <img src="images/app-screenshot.jpg" alt="陈汉升 APP 界面截图" />
-      <div class="cap">陈汉升 APP 实拍界面</div>
-    </div>
-  </div>
-</section>
-
-<!-- 开源技能 -->
-<section class="opensource" id="opensource">
-  <div class="wrap">
-    <div class="sec-title">人格 · 开源驱动</div>
-    <div class="sec-sub">话术与处世哲学，蒸馏自开源技能库</div>
-
-    <div class="oss-card">
-      <div class="oss-shot">
-        <img src="images/skill-cover.jpg" alt="awesome-chenhansheng-skill 开源技能库" />
-      </div>
-      <div class="oss-info">
-        <span class="repo">
-          <svg viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
-          awesome-chenhansheng-skill
-        </span>
-        <h3>陈汉升式为人处世与恋爱技巧</h3>
-        <p>
-          从 342 万字小说《我真没想重生啊》中系统蒸馏出的 45 个可执行人际判断维度与语言风格
-          ——递烟、敬酒、推拉、情感债务、江湖话术，全部开源。
-        </p>
-        <a class="btn btn-ghost" style="align-self:flex-start;"
-           href="https://github.com/yan-stone-computer/awesome-chenhansheng-skill"
-           target="_blank" rel="noopener">GitHub 仓库
-          <svg viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+<main>
+<!-- ======================= HERO ======================= -->
+<section class="hero" aria-labelledby="heroTitle">
+  <div class="hero-bg" aria-hidden="true"><div class="hero-grain"></div></div>
+  <div class="hero-watermark" aria-hidden="true">俊</div>
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <div class="eyebrow reveal">Nexcore 出品 · 陈英俊智能体对话 APP × 45 维人格技能 × Humanizer 去 AI 味</div>
+      <h1 class="display reveal" id="heroTitle" style="--d:80ms">三十五岁的灵魂，<br /><span class="gold-text">十八岁的皮囊。</span></h1>
+      <p class="hero-lead reveal" style="--d:160ms">他是陈英俊（本名陈汉升）。一个把 <strong>342 万字</strong>人生阅历，压进 <strong>45 个可执行判断维度</strong>的老油条。现在，他能住进你的 Android 手机、Windows 桌面——也能直接翻开在这一页上。</p>
+      <div class="hero-ctas reveal" style="--d:240ms">
+        <a class="btn btn-gold" href="download/ChenHanshen_v4.2.0.apk" download="陈英俊_v4.2.0.apk">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          下载 Android APK
+        </a>
+        <a class="btn btn-ghost" href="https://github.com/yan-stone-computer/awesome-chenhansheng-skill/releases/latest/download/ChenHanshen-Windows-v4.2.0.zip" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="1.6"/><path d="M8 20h8M12 16v4"/></svg>
+          下载 Windows 版
+        </a>
+        <a class="link-arrow" href="#voice" style="margin-left:4px">先听他说一句
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
         </a>
       </div>
+      <div class="hero-meta reveal" style="--d:320ms">
+        <b>v4.2.0</b><span class="dot"></span><span>Android 8.0+ / Windows 10+</span><span class="dot"></span><span>对话平台 3 选 1：DeepSeek / 火山方舟 / 阿里百炼</span><span class="dot"></span><span>已内嵌完整 SKILL.md</span>
+      </div>
+      <a class="hero-scroll reveal" href="#story" style="--d:380ms" aria-label="向下滚动到故事">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="12" y1="4" x2="12" y2="20"/><polyline points="6 14 12 20 18 14"/></svg>
+        向下 · 看一个老油条是怎么被蒸馏出来的
+      </a>
     </div>
-  </div>
-</section>
-
-<!-- 下载 -->
-<section class="download" id="download">
-  <div class="wrap">
-    <div class="sec-title">下载安装</div>
-    <div class="sec-sub">安卓安装包，传手机就能装</div>
-
-    <div class="dl-card">
-      <div class="apk-name">陈汉升 v4.1.0</div>
-      <div class="dl-tags">
-        <span>原生安卓</span><span>Android 8.0+</span><span>9 MB</span><span>剧情知识库</span><span>会话记忆</span><span>生图</span><span>识图零配置</span><span>无内置 Key</span>
+    <div class="hero-visual reveal" style="--d:200ms" aria-hidden="true">
+      <div class="hero-glow"></div>
+      <div class="phone">
+        <div class="phone-notch"></div>
+        <div class="phone-screen">
+          <img src="images/app-screenshot.jpg" alt="" width="1080" height="2400" decoding="async" />
+        </div>
       </div>
-      <div style="display:flex;flex-direction:column;gap:12px;align-items:center;">
-        <a class="dl-btn" href="download/ChenHanshen_v4.1.0.apk" download="陈汉升_v4.1.0.apk" style="width:100%;max-width:360px;justify-content:center;">
-          <svg viewBox="0 0 24 24" style="width:18px;height:18px;vertical-align:-3px;stroke:currentColor;stroke-width:2.4;fill:none;stroke-linecap:round;stroke-linejoin:round;margin-right:8px;"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-          直链下载 APK（推荐）
-        </a>
-        <a class="btn btn-ghost" href="https://pan.baidu.com/s/1qBZf9LpIVY7sBzOd0Q7AWg?pwd=t4fb" target="_blank" rel="noopener" style="width:100%;max-width:360px;justify-content:center;">
-          百度网盘下载（提取码 t4fb）
-        </a>
+      <div class="glass-chip chip-a">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z"/></svg></span>
+        <span>45 维人格技能<small>已内嵌 SKILL.md · 文字语气契约</small></span>
       </div>
-      <div class="dl-note">⚠️ QQ/微信内置浏览器可能把 APK 误存为 .txt —— 请用<b style="color:var(--gold-soft);">手机自带浏览器（Chrome/华为浏览器等）</b>打开本页再下载；或长按链接选"在浏览器打开"。</div>
-
-      <div class="steps">
-        <div class="step">
-          <b><i>1</i>下载 APK</b>
-          <p>用手机自带浏览器打开本页，点"直链下载 APK"（QQ/微信内置浏览器会把 APK 误存成 txt）。</p>
-        </div>
-        <div class="step">
-          <b><i>2</i>填入你的 Key</b>
-          <p>首次打开自动弹出设置：只需填 DeepSeek Key（必填）开聊；识图、生图已内置免费引擎，零配置直接用。</p>
-        </div>
-        <div class="step">
-          <b><i>3</i>开唠</b>
-          <p>感情、饭局、职场、被欺负了——跟汉升直说。发图也行，他眼神好使。</p>
-        </div>
+      <div class="glass-chip chip-b">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span>
+        <span>1000+ 章剧情知识库<small>聊到哪段都接得上原著</small></span>
+      </div>
+      <div class="glass-chip chip-c">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg></span>
+        <span>识图 · 生图 · 会话记忆<small>多引擎 + 离线 OCR · 零配置</small></span>
       </div>
     </div>
   </div>
 </section>
 
-<footer>
+<!-- ======================= 01 出戏 ======================= -->
+<section class="section" id="story" aria-labelledby="storyTitle">
   <div class="wrap">
-    <div>陈汉升 · 智能体对话 APP</div>
-    <div>基于 <b>DeepSeek</b> 对话模型 · 内置 <b>智谱</b> 免费引擎（识图/生图，国内直连） · 原生 Kotlin 开发</div>
-    <div>人格蒸馏自开源技能库 <a href="https://github.com/yan-stone-computer/awesome-chenhansheng-skill" target="_blank" rel="noopener" style="color:var(--gold-soft)">awesome-chenhansheng-skill</a> · 仅供个人学习使用</div>
-    <div style="margin-top:6px;">启核 Nexcore 出品 · <a href="https://yan-stone-computer.github.io/Nexcore/" target="_blank" rel="noopener" style="color:var(--gold-soft)">团队总官网</a></div>
+    <div class="section-head">
+      <div class="chapter-no reveal">01 / 出戏</div>
+      <h2 class="display reveal" id="storyTitle" style="--d:80ms">为什么大多数 AI 角色，<br />聊三句就出戏？</h2>
+      <p class="lead reveal" style="--d:160ms">不是模型不聪明。是没人教它——陈英俊在这个场面，会怎么开口。它会给正确答案，但给不了那种「这就是他会说的话」的感觉。</p>
+    </div>
+    <div class="offbeat-list">
+      <div class="offbeat reveal" style="--d:0ms"><span class="k">01 · 正确，但没人味</span><p>「首先，你需要判断这是偶发行为还是长期模式……」先列三点建议，再补一句「希望对你有帮助」。都对，听完更累。</p></div>
+      <div class="offbeat reveal" style="--d:80ms"><span class="k">02 · 懂设定，不懂场面</span><p>知道他是重生者、是班长、是果壳创始人。却不知道饭局上被劝酒时，这句话该怎么挡回去、给谁留面子。</p></div>
+      <div class="offbeat reveal" style="--d:160ms"><span class="k">03 · 记台词，不记分寸</span><p>会学「老子」「嘿嘿」，开口就是十个口头禅。像模仿秀，不像本人——真正的分寸，是什么时候不说、什么时候收。</p></div>
+    </div>
+
+    <div class="compare-shell reveal" style="margin-top: clamp(34px, 5vw, 56px); --d:120ms">
+      <div class="compare-tabs" role="tablist" aria-label="选择一个问题，对比两种回答" id="compareTabs"></div>
+      <div class="compare-grid" id="compareGrid" role="tabpanel" aria-live="polite"></div>
+      <div class="compare-foot">
+        <div class="compare-note">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z"/></svg>
+          陈英俊式回答来自内嵌的「角色文字语气契约」+ Humanizer 去 AI 味自检：先用 45 维定判断、方法和分寸，再把 AI 味刮掉——不凑三点、不升华、不说客服话。
+        </div>
+        <div class="compare-next">
+          <a class="link-arrow" href="#craft">这 45 个维度，是怎么来的
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+          <button class="icon-btn" id="compareNext" type="button" aria-label="换一个问题">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= 02 蒸馏 (light editorial) ======================= -->
+<section class="section craft" id="craft" aria-labelledby="craftTitle">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="chapter-no reveal">02 / 蒸馏</div>
+      <h2 class="display reveal" id="craftTitle" style="--d:80ms">342 万字，蒸馏成 45 个判断。</h2>
+    </div>
+    <div class="craft-grid">
+      <div class="archive-photo reveal">
+        <div class="archive-frame">
+          <img src="images/app-cover.jpg" alt="陈汉升与萧容鱼 · 水彩插画" width="1080" height="598" loading="lazy" decoding="async" />
+        </div>
+        <div class="archive-caption"><b>《我真没想重生啊》</b><span>柳岸花又明 · 342 万字</span></div>
+        <div class="archive-stamp" aria-hidden="true">已蒸馏<small>45 DIMENSIONS</small></div>
+      </div>
+      <div class="craft-copy">
+        <h3 class="reveal" style="--d:100ms">他不是「会说话」。<br />他是先看懂了，再开口。</h3>
+        <p class="reveal" style="--d:160ms">《我真没想重生啊》写了 342 万字。陈汉升在里面递过烟、敬过酒、说过软话，也翻过脸。我们把这 <strong>101,846 行原文</strong>拆开，用 6 个并行检索 + 精确比对，找出他每一次开口背后的判断——<strong>先看什么信号、给什么反应、留什么退路</strong>。</p>
+        <p class="reveal" style="--d:220ms">最后压成 <strong>45 个可执行的维度</strong>：不是鸡汤，不是话术模板，是能在下一次饭局、下一次汇报、下一条消息里直接用得上的东西。再套上一层「文字语气契约」——短句、先判断、少解释、别像 AI。</p>
+        <p class="reveal" style="--d:280ms">于是它不只是「陈英俊会怎么做」的分析报告。是陈英俊在用他的语气，跟你说话。</p>
+        <div class="craft-cta reveal" style="--d:320ms">
+          <a class="btn btn-ink" href="#skill">翻开 45 维技能
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+          <a class="btn btn-ghost" href="https://github.com/yan-stone-computer/awesome-chenhansheng-skill/blob/main/SKILL.md" target="_blank" rel="noopener" style="color:#1c1917;border-color:rgba(28,25,23,.28);background:rgba(28,25,23,.04)">读原文 SKILL.md ↗</a>
+        </div>
+      </div>
+    </div>
+    <div class="stats reveal" style="--d:120ms">
+      <div class="stat"><span class="num">342<em>万</em></span><span class="lbl">原著字数</span><span class="sub">Source words</span></div>
+      <div class="stat"><span class="num">101,846</span><span class="lbl">原著行数</span><span class="sub">Lines distilled</span></div>
+      <div class="stat"><span class="num">45</span><span class="lbl">可执行判断维度</span><span class="sub">Judgment dimensions</span></div>
+      <div class="stat"><span class="num">12</span><span class="lbl">组文字语气标定样例</span><span class="sub">Tone calibrations</span></div>
+    </div>
+    <div class="formulas reveal" id="formulas" style="--d:160ms" aria-label="三条公式"></div>
+    <blockquote class="craft-quote reveal" style="--d:200ms">「最好的技巧是无痕的——自然，是最高级。」<small>—— 陈汉升 · 终极心法</small></blockquote>
+  </div>
+</section>
+
+<!-- ======================= 03 45 维技能 ======================= -->
+<section class="section" id="skill" aria-labelledby="skillTitle">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="chapter-no reveal">03 / 翻开技能</div>
+      <h2 class="display reveal" id="skillTitle" style="--d:80ms">整本 SKILL.md，<br />直接嵌在这一页。</h2>
+      <p class="lead reveal" style="--d:160ms">45 个维度、6 节文字语气契约——不是截图，不是节选。点开任意一张卡，看到的就是技能原文；也可以把它装进 Claude Code、Cursor、WorkBuddy。</p>
+    </div>
+
+    <div class="atlas-toolbar reveal">
+      <div class="atlas-tabs" id="atlasTabs" role="tablist" aria-label="按主题筛选维度"></div>
+      <label class="atlas-search" for="atlasSearch">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input id="atlasSearch" type="search" placeholder="搜：敬酒、借钱、冷战、称呼…" autocomplete="off" spellcheck="false" aria-label="搜索 45 维技能" />
+      </label>
+    </div>
+    <p class="atlas-count" id="atlasCount" aria-live="polite"></p>
+    <div class="atlas-grid" id="atlasGrid"></div>
+    <div class="atlas-empty" id="atlasEmpty" hidden>没找到这一条。换个词试试，或者 <button type="button" class="link-arrow" id="atlasReset">看全部 45 维</button></div>
+
+    <div class="tone-strip reveal">
+      <span class="t-label">文字语气契约 · 先于所有策略</span>
+      <div id="toneChips" style="display:flex;flex-wrap:wrap;gap:8px"></div>
+    </div>
+
+    <div class="install-strip reveal">
+      <div class="install-card">
+        <h4>把技能装进你的 AI</h4>
+        <p>同一份技能，也能单独装进 Claude Code、Cursor、OpenCode、Trae、WorkBuddy。仓库里带现成配置与一键脚本。</p>
+        <div class="cmd-line"><code>git clone https://github.com/yan-stone-computer/awesome-chenhansheng-skill.git</code><button class="copy-btn" type="button" data-copy="git clone https://github.com/yan-stone-computer/awesome-chenhansheng-skill.git" aria-label="复制克隆命令"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button></div>
+        <div class="cmd-line"><code>bash scripts/install.sh</code><button class="copy-btn" type="button" data-copy="bash scripts/install.sh" aria-label="复制安装命令"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button></div>
+        <div class="install-links"><a class="link-arrow" href="https://github.com/yan-stone-computer/awesome-chenhansheng-skill#-安装" target="_blank" rel="noopener">安装说明 <span aria-hidden="true">↗</span></a><a class="link-arrow" href="https://github.com/yan-stone-computer/awesome-chenhansheng-skill/tree/main/configs" target="_blank" rel="noopener">各平台配置 <span aria-hidden="true">↗</span></a></div>
+      </div>
+      <div class="install-card">
+        <h4>已经嵌进网页里了</h4>
+        <p>下面的在线试聊，系统提示词就是完整 SKILL.md（45 维 + 文字语气契约）。网页试聊直连 DeepSeek（浏览器跨域限制）：填上你自己的 DeepSeek Key，就能直接和「带着整本技能」的陈英俊聊；不填也能先看看 12 组标定回答。想用火山方舟 / 阿里百炼？到手机版或 Windows 版的「接入设置」里切换。</p>
+        <a class="btn btn-ghost btn-sm" href="#chat">去在线试聊
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+        <a class="link-arrow" href="#voice" style="margin-left:10px">或者先听他说一句</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= 04 听他说一句 ======================= -->
+<section class="section" id="voice" aria-labelledby="voiceTitle" style="padding-top: clamp(36px, 6vw, 72px)">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="chapter-no reveal">04 / 校准</div>
+      <h2 class="display reveal" id="voiceTitle" style="--d:80ms">先听他说一句。</h2>
+      <p class="lead reveal" style="--d:160ms">12 个你大概率遇到过的场面。点一个，看陈英俊怎么回——不是分析，是他开口。</p>
+    </div>
+    <div class="voice-grid">
+      <div class="scene-list reveal" id="sceneList" role="group" aria-label="选择场景"></div>
+      <div class="answer-card reveal" id="answerCard" style="--d:100ms" aria-live="polite"></div>
+    </div>
+    <p style="margin:22px 0 0;font-size:12px;color:var(--text-low);line-height:1.8;max-width:760px">这些回答来自 <code class="mono">references/text-tone-examples.md</code> 的 12 组合成标定样例（并非原著原文），用来校准「怎么起句、哪里停、什么时候少解释」。和 APP / 桌面版里的陈英俊聊，他会按你的处境现回。</p>
+  </div>
+</section>
+
+<!-- ======================= 05 随身携带 ======================= -->
+<section class="section" id="download" aria-labelledby="downloadTitle">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="chapter-no reveal">05 / 随身携带</div>
+      <h2 class="display reveal" id="downloadTitle" style="--d:80ms">两端的陈英俊：<br />口袋里的 Android，桌面上的 Windows。</h2>
+      <p class="lead reveal" style="--d:160ms">同一份 45 维技能、同一套文字语气契约，装进手机和电脑。Key 只存本机；识图、生图内置免费引擎，零配置。</p>
+    </div>
+
+    <div class="platform-grid">
+      <!-- Android -->
+      <article class="platform-card reveal" aria-labelledby="androidTitle">
+        <div class="platform-head">
+          <div class="platform-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 9.5A2.5 2.5 0 0 1 7.5 7h9A2.5 2.5 0 0 1 19 9.5V17a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V9.5z"/><path d="M7.5 7L6 4M16.5 7L18 4"/><circle cx="9" cy="11" r="0.6" fill="currentColor"/><circle cx="15" cy="11" r="0.6" fill="currentColor"/><path d="M8 21h8"/></svg></div>
+          <div><div class="platform-kicker">Android · Native Kotlin</div><h3 class="platform-title" id="androidTitle">陈英俊 · 手机版</h3></div>
+        </div>
+        <p class="platform-desc">原生 Kotlin 应用，不是网页套壳。深色鎏金聊天界面，开机就能开唠；把整本 SKILL.md 和 1000+ 章原著知识库一起装进口袋。对话平台 3 选 1：DeepSeek / 火山方舟 / 阿里百炼。</p>
+        <ul class="feature-chips">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>对话平台 3 选 1</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>45 维技能内嵌</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>文字语气契约</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>多引擎识图 + 离线 OCR</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>AI 生图 / 生视频</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>1000+ 章剧情知识库</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>会话记忆</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Key 只存本机</li>
+        </ul>
+        <div class="platform-meta"><span>版本 <b>v4.2.0</b></span><span>Android <b>8.0+</b></span><span>约 <b>9 MB</b></span><span>无内置 Key</span></div>
+        <div class="platform-actions">
+          <a class="btn btn-gold" href="download/ChenHanshen_v4.2.0.apk" download="陈英俊_v4.2.0.apk">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            下载 APK
+          </a>
+          <a class="btn btn-ghost btn-sm" href="https://pan.baidu.com/s/1qBZf9LpIVY7sBzOd0Q7AWg?pwd=t4fb" target="_blank" rel="noopener">百度网盘（提取码 t4fb）</a>
+        </div>
+        <p class="platform-note">首次打开在右上角「接入设置」里 3 选 1：DeepSeek / 火山方舟 / 阿里百炼，填对应平台的 API Key 即可开聊（模型名可改）；识图、生图已内置免费引擎，零配置。QQ / 微信内置浏览器可能把 APK 误存为 <code class="mono">.txt</code>——请用手机自带浏览器打开本页下载。</p>
+      </article>
+
+      <!-- Windows -->
+      <article class="platform-card windows reveal" style="--d:100ms" aria-labelledby="windowsTitle">
+        <span class="badge-new">NEW · v4.2.0</span>
+        <div class="platform-head">
+          <div class="platform-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="1.6"/><path d="M8 20h8M12 16v4"/></svg></div>
+          <div><div class="platform-kicker">Windows · Desktop App</div><h3 class="platform-title" id="windowsTitle">陈英俊 · 桌面版</h3></div>
+        </div>
+        <p class="platform-desc">把陈英俊请到桌面上：独立窗口、流式对话、45 维技能图鉴随手翻。DeepSeek / 火山方舟 / 阿里百炼 3 选 1；解压即用，首次打开填入对应平台 Key；聊天记录与 Key 只存在本机。</p>
+        <ul class="feature-chips">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>对话平台 3 选 1</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>45 维技能内嵌</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>文字语气契约</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>技能图鉴 · 45 维可检索</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>1000+ 章剧情知识库</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>识图 · AI 生图</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>本机会话记忆</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Key 只存本机</li>
+        </ul>
+        <div class="platform-preview">
+          <img src="images/app-desktop.jpg" alt="陈英俊 Windows 桌面版界面：左侧技能图鉴与快捷提问，右侧与陈英俊的对话" width="1440" height="900" loading="lazy" decoding="async" />
+          <span class="cap">Windows 版实拍 · 对话 + 45 维技能图鉴</span>
+        </div>
+        <div class="platform-meta" style="margin-top:20px"><span>版本 <b>v4.2.0</b></span><span>Windows <b>10 / 11 x64</b></span><span>约 <b>100 MB</b></span><span>免安装 zip</span></div>
+        <div class="platform-actions">
+          <a class="btn btn-gold" href="https://github.com/yan-stone-computer/awesome-chenhansheng-skill/releases/latest/download/ChenHanshen-Windows-v4.2.0.zip" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            下载 Windows 版
+          </a>
+          <a class="btn btn-ghost btn-sm" href="https://github.com/yan-stone-computer/awesome-chenhansheng-skill/releases" target="_blank" rel="noopener">发布页 / 更新记录 ↗</a>
+        </div>
+        <p class="platform-note">Windows 版以 zip 发布：解压后双击 <code class="mono">ChenHanshen.exe</code> 即可，无需安装 Node / 浏览器。首次打开在「接入设置」里 3 选 1（DeepSeek / 火山方舟 / 阿里百炼）填对应 API Key（模型名可改）。若 SmartScreen 提示未知发布者，点「更多信息 → 仍要运行」（个人项目未购买签名证书）。</p>
+      </article>
+    </div>
+
+    <div class="three-ways reveal">
+      <a class="way" href="download/ChenHanshen_v4.2.0.apk" download="陈英俊_v4.2.0.apk"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M4 21h16"/></svg></span><span>Android APK · 直链<small>v4.2.0 · 约 9 MB · 官方镜像</small></span></a>
+      <a class="way" href="https://github.com/yan-stone-computer/awesome-chenhansheng-skill/releases/latest/download/ChenHanshen-Windows-v4.2.0.zip" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="1.6"/><path d="M8 20h8M12 16v4"/></svg></span><span>Windows 桌面版<small>v4.2.0 · zip · GitHub Releases</small></span></a>
+      <a class="way" href="https://pan.baidu.com/s/1qBZf9LpIVY7sBzOd0Q7AWg?pwd=t4fb" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 10h-1.3A6 6 0 1 0 5 15.3"/><path d="M18 10a4 4 0 0 1 1 7.9H8"/></svg></span><span>百度网盘 · 备用<small>提取码 t4fb · 与 GitHub 同步</small></span></a>
+    </div>
+
+    <!-- ============ LIVE CHAT ============ -->
+    <div class="live-chat reveal" id="chat" aria-labelledby="chatTitle">
+      <div class="chat-top">
+        <div class="chat-avatar chat-avatar-img" aria-hidden="true"><img src="images/avatar.jpg" alt="" /></div>
+        <div class="chat-who"><b id="chatTitle">在线试聊 · 陈英俊</b><small>已内嵌完整 SKILL.md · 在线试聊直连 DeepSeek</small></div>
+        <div class="chat-top-right">
+          <span class="chat-key-status" id="chatKeyStatus">未设置 Key</span>
+          <button class="btn btn-ghost btn-sm" id="chatKeyToggle" type="button" aria-expanded="false" aria-controls="chatKeyPanel">设置 Key</button>
+          <button class="btn btn-ghost btn-sm" id="chatClear" type="button">清空对话</button>
+        </div>
+      </div>
+      <div class="chat-key-panel" id="chatKeyPanel">
+        <div class="chat-key-row">
+          <input type="password" id="chatKeyInput" placeholder="粘贴你的 DeepSeek API Key（sk-…）" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="DeepSeek API Key" />
+          <button class="btn btn-gold btn-sm" id="chatKeySave" type="button">保存到本机浏览器</button>
+          <button class="btn btn-ghost btn-sm" id="chatKeyClear" type="button">清除</button>
+        </div>
+        <p>网页试聊为了即开即用，只直连 <b>DeepSeek</b>（浏览器跨域限制）；<b>手机版与 Windows 版</b>都支持 <b>3 选 1：DeepSeek / 火山方舟 / 阿里百炼</b>，在「接入设置」里选平台、填对应 Key 即可，模型名可改。Key 只保存在你自己的浏览器里，请求直接发给 <code class="mono">api.deepseek.com</code>，不经过本站服务器、不入库。还没有 Key？到 <a href="https://platform.deepseek.com/" target="_blank" rel="noopener">platform.deepseek.com</a> 申请充值后即可用。不填 Key 也能看完整 45 维技能与 12 组回答。</p>
+      </div>
+      <div class="chat-body">
+        <div class="chat-messages" id="chatMessages" role="log" aria-live="polite" aria-label="与陈英俊的对话"></div>
+        <div class="chat-chips" id="chatChips"></div>
+        <div class="chat-compose">
+          <textarea id="chatInput" rows="1" placeholder="比如：领导临下班塞了个活，明天就要，怎么回？" aria-label="跟陈英俊说点什么"></textarea>
+          <button class="chat-send" id="chatSend" type="button" aria-label="发送消息">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+          </button>
+        </div>
+        <div class="chat-footnote">网页试聊回答由 <b>deepseek-chat</b> 现场生成（APP / 桌面版可切换 DeepSeek、火山方舟、阿里百炼 3 家），系统提示词 = 内嵌的完整 SKILL.md（45 维 + 文字语气契约）。AI 生成内容仅供娱乐与参考；涉及现实伤害、欺骗、违法或明显不对等关系，请以清醒判断为准。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= FAQ ======================= -->
+<section class="section" id="faq" aria-labelledby="faqTitle" style="padding-top: clamp(16px, 3vw, 40px)">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="chapter-no reveal">FAQ</div>
+      <h2 class="display reveal" id="faqTitle" style="--d:80ms; font-size: clamp(30px, 4vw, 46px)">你可能想问的几件事</h2>
+    </div>
+    <div class="faq-list">
+      <details class="faq-item reveal"><summary>为什么他说话不像 AI、不像客服？<span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span></summary><div class="faq-body"><p>系统提示词里是两层分工：<strong>本项目的 45 维 SKILL.md 管「说什么、怎么判断」</strong>——先看信号，再给判断，语气按角色文字语气契约来；<strong>开源 <a href="https://github.com/blader/humanizer" target="_blank" rel="noopener">Humanizer</a>（MIT）管「怎么把话说得像活人」</strong>——去掉「不是…而是…」、强行三连、每段金句、客服开场白、「希望这对你有帮助」这类 AI 味，句子有长有短，敢下判断、敢有情绪。完整规则见 <a href="https://github.com/yan-stone-computer/awesome-chenhansheng-skill/blob/main/references/humanizer.md" target="_blank" rel="noopener">references/humanizer.md</a>，也内嵌在 SKILL.md 的 0.3「AI 腔避雷」里。</p></div></details>
+      <details class="faq-item reveal"><summary>识图、生图需要我另外配 Key 吗？<span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span></summary><div class="faq-body"><p>不需要。手机版与 Windows 版都内置了免费的智谱引擎（识图 GLM-4V-Flash、生图 CogView-3-Flash，国内直连、零配置），开箱即用。想用 Agnes AI 的境外多模态能力，可以在设置里另外填 Agnes Key（可选，失败会自动切回国内引擎）。</p></div></details>
+      <details class="faq-item reveal"><summary>支持哪些大模型平台？<span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span></summary><div class="faq-body"><p><strong>手机版与 Windows 版都支持 3 选 1：</strong>DeepSeek（默认 <code>deepseek-chat</code>）、火山方舟（默认 <code>doubao-seed-2-0-mini-260428</code>，可填方舟模型 ID 或推理接入点 <code>ep-…</code>）、阿里百炼（默认 <code>qwen-plus</code>）。三个平台各自保存 Key 与模型，在「接入设置」里选平台、填对应 API Key 即可切换，模型名也能改。网页在线试聊因浏览器跨域限制，目前只直连 DeepSeek。</p></div></details>
+      <details class="faq-item reveal"><summary>我的 API Key 保存在哪里？<span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span></summary><div class="faq-body"><p>Android 版：只存在手机本地的 SharedPreferences；Windows 版：只存在你电脑上的应用数据目录（Electron safeStorage 加密）；网页在线试聊：只存在当前浏览器的 localStorage，请求直接发往 <code>api.deepseek.com</code>。不会内置、不会上传到我们的服务器——本项目也没有服务器。</p></div></details>
+      <details class="faq-item reveal"><summary>这个 APP 和 45 维技能是什么关系？<span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span></summary><div class="faq-body"><p>同源。APP 和 Windows 版都把整本 <code>SKILL.md</code>（45 个可执行判断维度 + 文字语气契约）内嵌进系统提示词，再叠加 1000+ 章原著剧情知识库、会话记忆与多模态能力。同一份技能也能单独装进 Claude Code、Cursor、OpenCode、Trae、WorkBuddy——见上方「把技能装进你的 AI」。</p></div></details>
+      <details class="faq-item reveal"><summary>Windows 版怎么运行？需要装 Node 或浏览器吗？<span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span></summary><div class="faq-body"><p>不需要。Windows 版是打包好的桌面应用（Electron），支持 Windows 10 / 11 x64；下载 zip 解压后双击 <code>ChenHanshen.exe</code> 即可。未购买代码签名证书，首次运行若遇到 SmartScreen 提示，点「更多信息 → 仍要运行」。</p></div></details>
+      <details class="faq-item reveal"><summary>有剧情知识库吗？网页试聊呢？<span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span></summary><div class="faq-body"><p>手机版与 Windows 版内置《我真没想重生啊》1000+ 章剧情的离线检索，聊到具体人物、情节、原话时能对得上原著；并有会话记忆。网页在线试聊为了轻量只内嵌了完整 SKILL.md（45 维 + 语气契约），不带原著检索和长期记忆。</p></div></details>
+      <details class="faq-item reveal"><summary>之前那个 awesome-chenhansheng-app 仓库呢？<span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span></summary><div class="faq-body"><p>已合并到 <a href="https://github.com/yan-stone-computer/awesome-chenhansheng-skill" target="_blank" rel="noopener">awesome-chenhansheng-skill</a>：APP 官网、安装包与技能库由本仓库统一托管。旧仓库已归档（旧链接会跳到新官网），后续所有更新都在这里。</p></div></details>
+      <details class="faq-item reveal"><summary>内容来自原著吗？可以商用吗？<span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span></summary><div class="faq-body"><p>技能与人格蒸馏自柳岸花又明的小说《我真没想重生啊》，部分是合成标定样例（已标注），不是原著原文；APP 的剧情知识库来自原著检索。本项目为个人学习、研究与娱乐用途，与原作作者及出版方无关；角色形象与小说内容版权归原作者所有。请在合法合规的前提下使用，不要把角色策略当作现实伤害、欺骗或操控他人的借口。</p></div></details>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ======================= FOOTER ======================= -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="brand" href="#top" aria-label="回到顶部">
+          <span class="seal seal-img" aria-hidden="true"><img src="images/avatar.jpg" alt="" width="38" height="38" /></span>
+          <span class="brand-copy"><span class="brand-name">陈英俊</span><span class="brand-sub">重生之人生导师 · Nexcore</span></span>
+        </a>
+        <p>三十五岁的灵魂，十八岁的皮囊。把《我真没想重生啊》里那个陈汉升——网名陈英俊——装进你的手机与桌面——也把 45 个可执行的判断，留在这页上。</p>
+      </div>
+      <div class="footer-col">
+        <h5>产品</h5>
+        <a href="download/ChenHanshen_v4.2.0.apk" download="陈英俊_v4.2.0.apk">Android APK v4.2.0</a>
+        <a href="https://github.com/yan-stone-computer/awesome-chenhansheng-skill/releases/latest/download/ChenHanshen-Windows-v4.2.0.zip" target="_blank" rel="noopener">Windows 桌面版 v4.2.0</a>
+        <a href="#chat">在线试聊（网页）</a>
+        <a href="https://pan.baidu.com/s/1qBZf9LpIVY7sBzOd0Q7AWg?pwd=t4fb" target="_blank" rel="noopener">百度网盘（t4fb）</a>
+      </div>
+      <div class="footer-col">
+        <h5>技能与源码</h5>
+        <a href="https://github.com/yan-stone-computer/awesome-chenhansheng-skill" target="_blank" rel="noopener">GitHub 仓库 ↗</a>
+        <a href="https://github.com/yan-stone-computer/awesome-chenhansheng-skill/blob/main/SKILL.md" target="_blank" rel="noopener">SKILL.md 原文 ↗</a>
+        <a href="https://github.com/yan-stone-computer/awesome-chenhansheng-skill/blob/main/README.md" target="_blank" rel="noopener">README · 安装说明 ↗</a>
+        <a href="https://github.com/yan-stone-computer/awesome-chenhansheng-skill/releases" target="_blank" rel="noopener">Releases · 更新记录 ↗</a>
+      </div>
+      <div class="footer-col">
+        <h5>启核 Nexcore</h5>
+        <a href="https://yan-stone-computer.github.io/Nexcore/" target="_blank" rel="noopener">团队总官网 ↗</a>
+        <a href="https://github.com/yan-stone-computer" target="_blank" rel="noopener">GitHub 组织 ↗</a>
+        <a href="https://github.com/yan-stone-computer/Nexcore" target="_blank" rel="noopener">Nexcore 官网源码 ↗</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>© <span id="year">2026</span> 启核 Nexcore · 陈英俊智能体对话 APP 与 45 维人格技能库 · 仅供个人学习、研究与娱乐使用</div>
+      <div>角色与小说版权归原作者柳岸花又明所有<span class="dot">·</span>非官方项目<span class="dot">·</span>Design: UI/UX Pro Max</div>
+    </div>
   </div>
 </footer>
 
+<!-- ======================= DIALOG ======================= -->
+<dialog class="skill-dialog" id="skillDialog" aria-labelledby="dialogTitle">
+  <div class="dialog-inner">
+    <div class="dialog-head">
+      <div>
+        <div class="dialog-kicker" id="dialogKicker"></div>
+        <h3 class="dialog-title" id="dialogTitle"></h3>
+        <p class="dialog-sub" id="dialogSub"></p>
+      </div>
+      <button class="dialog-close" id="dialogClose" type="button" aria-label="关闭">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg>
+      </button>
+    </div>
+    <div class="dialog-body" id="dialogBody" tabindex="-1"></div>
+    <div class="dialog-foot">
+      <span class="dialog-hint"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z"/></svg><span id="dialogHint">内容原文来自 SKILL.md · ← → 可切换</span></span>
+      <div class="dialog-nav" id="dialogNav">
+        <button class="icon-btn" id="dialogPrev" type="button" aria-label="上一条"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg></button>
+        <span id="dialogPos"></span>
+        <button class="icon-btn" id="dialogNext" type="button" aria-label="下一条"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg></button>
+      </div>
+    </div>
+  </div>
+</dialog>
+
+<script src="assets/js/skill-data.js"></script>
+<script src="assets/js/skill-prompt.js"></script>
+<script src="assets/js/site.js"></script>
 </body>
 </html>

@@ -19,7 +19,7 @@
 
 ![License](https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge)
 [![官网](https://img.shields.io/badge/官网-awesome--chenhansheng--skill-181717?style=for-the-badge&logo=github&logoColor=white)](https://yan-stone-computer.github.io/awesome-chenhansheng-skill/)
-[![配套 APP](https://img.shields.io/badge/配套%20APP-陈汉升%20v4.1.0-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://yan-stone-computer.github.io/awesome-chenhansheng-skill/#download)
+[![配套 APP](https://img.shields.io/badge/配套%20APP-陈英俊%20v4.2.0%20·%20Android%20%2B%20Windows-A16207?style=for-the-badge&logo=android&logoColor=white)](https://yan-stone-computer.github.io/awesome-chenhansheng-skill/#download)
 ![Type](https://img.shields.io/badge/Type-WorkBuddy%20Skill-green.svg?style=for-the-badge)
 ![Source](https://img.shields.io/badge/Source-342万字-red.svg?style=for-the-badge)
 ![Dimensions](https://img.shields.io/badge/Dimensions-45-orange.svg?style=for-the-badge)
@@ -32,38 +32,73 @@
 
 ---
 
-## 📱 配套 APP：陈汉升 · 智能体对话 APP
+## 📱 配套 APP：陈英俊（本名陈汉升）· 智能体对话 APP（Android + Windows）
 
 > **🌐 官网**：<https://yan-stone-computer.github.io/awesome-chenhansheng-skill/>  
-> **📦 下载**：[直链 APK（v4.1.0 · 9 MB）](https://github.com/yan-stone-computer/awesome-chenhansheng-skill/raw/main/download/ChenHanshen_v4.1.0.apk) · [百度网盘（提取码 `t4fb`）](https://pan.baidu.com/s/1qBZf9LpIVY7sBzOd0Q7AWg?pwd=t4fb)
+> **📦 下载**：
+> - 🤖 **Android APK（v4.2.0 · 约 9 MB）**：[直链 APK](https://github.com/yan-stone-computer/awesome-chenhansheng-skill/raw/main/download/ChenHanshen_v4.2.0.apk) · [GitHub Release](https://github.com/yan-stone-computer/awesome-chenhansheng-skill/releases/latest) · [百度网盘（提取码 `t4fb`）](https://pan.baidu.com/s/1qBZf9LpIVY7sBzOd0Q7AWg?pwd=t4fb)
+> - 🪟 **Windows 桌面版（v4.2.0 · 约 155 MB）**：[ChenHanshen-Windows-v4.2.0.zip](https://github.com/yan-stone-computer/awesome-chenhansheng-skill/releases/latest/download/ChenHanshen-Windows-v4.2.0.zip)（免安装 zip，解压后双击 `ChenHanshen.exe`）
 
-> 原 `awesome-chenhansheng-app` 仓库已合并到本仓库：**APP 官网与安卓安装包由本仓库统一托管**，旧官网地址自动跳转到新官网。
+> 原 `awesome-chenhansheng-app` 仓库已合并到本仓库：**APP 官网与安装包由本仓库统一托管**，旧官网地址自动跳转到新官网。
 
 <div align="center">
-  <a href="https://yan-stone-computer.github.io/awesome-chenhansheng-skill/"><img src="images/app-screenshot.jpg" width="260" alt="陈汉升 APP 界面实拍" style="border-radius: 28px;" /></a>
+  <a href="https://yan-stone-computer.github.io/awesome-chenhansheng-skill/"><img src="images/app-screenshot.jpg" width="260" alt="陈英俊 APP 界面预览" style="border-radius: 28px;" /></a>
   <br/>
-  <sub>APP 真机界面 · 深色鎏金主题 · 官网与安装包都在本仓库</sub>
+  <sub>Android 界面预览（v4.2.0 新版）· 深色鎏金主题 · 官网与安装包都在本仓库</sub>
 </div>
 
-**把《我真没想重生啊》里的陈汉升装进你的手机** —— 原生安卓 AI 角色扮演应用（Kotlin 2.0 · Material 3）：
+**把《我真没想重生啊》里的陈汉升装进手机和电脑——网名「陈英俊」，头像也换成这位了。** v4.2.0 起：**完整 45 维 SKILL.md（含 6 节文字语气契约）直接嵌入系统提示词**，并把原著知识库、会话记忆、识图生图一起打包；**对话模型 3 选 1：DeepSeek / 火山方舟 / 阿里百炼**。为了让回答不像 AI、不像客服，提示词还融合了开源 **Humanizer** 去 AI 味规则：**先用我们的 SKILL.md 固定判断、方法和语气，再用 Humanizer 把语言修得像活人**。
+
+> 🎭 **关于名字**：App / 官网对外展示的网名是 **陈英俊**（本名陈汉升）。45 维技能库、仓库名与原著引用仍沿用「陈汉升」；提示词里明确写了「网名叫陈英俊，陈汉升是本名，不主动提」。头像已从「陈」字金印换成新角色头像。
+
+### ✨ v4.2.0 更新亮点
+
+| | 更新 | 说明 |
+|---|---|---|
+| 🧬 | **完整 SKILL.md 内嵌** | 系统提示词从「浓缩版」升级为「完整 SKILL.md」：45 个判断维度 + 文字语气契约 6 节 + 12 组标定样例，角色稳定度、说话味明显更足 |
+| 🗣️ | **融合 Humanizer 去 AI 味** | 接入开源 [blader/humanizer](https://github.com/blader/humanizer)（MIT）规则并中文化：清理「不是…而是…」、强行三连、每段金句、客服开场/收尾、破折号滥用、抽象大词；句子有长有短，敢下判断、有情绪。规则写入 `SKILL.md` 0.3 与 `references/humanizer.md`，App / Windows / 网页试聊的系统提示词全部生效 |
+| 🔀 | **对话平台 3 选 1** | DeepSeek、火山方舟（默认 `doubao-seed-2-0-mini-260428`，可填模型 ID 或推理接入点 `ep-…`）、阿里百炼（默认 `qwen-plus`）；各自保存 Key 与模型，模型名可改 |
+| 🪟 | **新增 Windows 桌面版** | Electron 独立窗口：流式对话、45 维技能图鉴检索、1000+ 章知识库离线检索、识图/生图、会话记忆、Key 本机加密 |
+| 🎨 | **官网重做** | 按 ui-ux-pro-max 设计体系（Luxury/Premium · Liquid Glass · 墨金 + Ivory）重写：滚动叙事、45 维图鉴、12 组标定问答、**用完整 SKILL.md 当系统提示词的在线试聊** |
+
+**App 特性（Android & Windows 共通）：**
 
 | | 特性 | 说明 |
 |---|---|---|
-| 🗣️ | **陈汉升人格对话** | 口头禅、笑声、见人下菜的语气、江湖智慧，深度还原角色；人格蒸馏自本仓库的 45 个维度技能库 |
-| 🖼️ | **多引擎识图** | 截图 / 照片 / 表情包都能看；内置免费引擎（国内直连、零配置），多引擎自动切换 + 本地离线 OCR 兜底 |
-| 🎨 | **AI 生图** | 输入栏魔法棒一键生图；内置免费引擎（国内直连、零配置） |
-| 🧠 | **剧情知识库** | 内置《我真没想重生啊》1000+ 章全文索引，聊到任何情节都对得上原著 |
+| 🗣️ | **陈英俊人格对话** | 网名陈英俊（本名陈汉升）：口头禅、笑声、见人下菜的语气、江湖智慧；系统提示词内嵌完整 45 维 SKILL.md，并用 Humanizer 去 AI 味自检把语言修得像活人 |
+| 🔀 | **对话平台 3 选 1** | DeepSeek / 火山方舟 / 阿里百炼（OpenAI 兼容接口）；各自保存 Key 与模型，模型 ID 可自定义；**没有内置任何对话 Key** |
+| 🖼️ | **多引擎识图** | 截图 / 照片 / 表情包都能看；与对话平台无关，内置免费引擎（智谱 GLM-4V-Flash，国内直连、零配置）；Android 版另有 Agnes 可选与本地 OCR 兜底 |
+| 🎨 | **AI 生图** | 输入栏魔法棒一键生图（CogView-3-Flash，内置免费，零配置）；Android 版另有生视频 |
+| 🧠 | **剧情知识库** | 内置《我真没想重生啊》1000+ 章全文索引，聊到任何情节都对得上原著（本机离线检索） |
 | 🗣️ | **会话记忆** | 记得你说过的事、正在烦的事，下次接着聊；清空对话记忆同步清零 |
-| 🔒 | **Key 只存本机** | DeepSeek Key 仅保存在手机本地，不内置、不上传、不共享 |
-| 📱 | **纯原生 APP** | Kotlin + Material 3 + RecyclerView + OkHttp，非网页套壳，启动快、手感顺 |
+| 🔒 | **Key 只存本机** | Android：SharedPreferences；Windows：应用数据目录（Electron safeStorage 加密）；不内置、不上传、不共享 |
+| 📱 | **纯原生 / 独立桌面端** | Android：Kotlin + Material 3 + RecyclerView + OkHttp，非网页套壳；Windows：Electron 45 独立窗口，非浏览器标签页 |
 
-**使用三步：**
+**使用三步（Android）：**
 
 1. **下载 APK**：用手机自带浏览器打开[官网](https://yan-stone-computer.github.io/awesome-chenhansheng-skill/)点「直链下载 APK」（QQ/微信内置浏览器可能把 APK 误存为 `.txt`，请用手机自带浏览器或长按选「在浏览器打开」），也可从[百度网盘](https://pan.baidu.com/s/1qBZf9LpIVY7sBzOd0Q7AWg?pwd=t4fb)（提取码 `t4fb`）下载
-2. **填入你的 Key**：首次打开自动弹出设置，只需填 DeepSeek Key（必填）开聊；识图、生图已内置免费引擎，零配置直接用
-3. **开唠**：感情、饭局、职场、被欺负了——跟汉升直说；发图也行，他眼神好使
+2. **3 选 1 填 Key**：首次打开自动弹出「接入设置」，选 DeepSeek / 火山方舟 / 阿里百炼 任一平台，填对应 API Key（模型可改）开聊；识图、生图已内置免费引擎，零配置直接用
+3. **开唠**：感情、饭局、职场、被欺负了——跟英俊直说；发图也行，他眼神好使
 
-> 平台：Android 8.0+ · 版本 v4.1.0 · 约 9 MB · 无内置 Key。APP 本体为独立 Kotlin 工程（源码不在本仓库）；本仓库托管其**官网落地页**与**安装包镜像**，并继续维护技能库。官网源码即根目录 [`index.html`](index.html)，下载资源在 [`download/`](download/)。
+**使用三步（Windows）：**
+
+1. **下载 zip**：从[官网](https://yan-stone-computer.github.io/awesome-chenhansheng-skill/#download)或 [Release](https://github.com/yan-stone-computer/awesome-chenhansheng-skill/releases/latest) 下载 `ChenHanshen-Windows-v4.2.0.zip`（约 155 MB）
+2. **解压双击**：解压后运行 `ChenHanshen.exe`（无需安装 Node / 浏览器）；首次打开弹出「接入设置」，选平台填 Key。SmartScreen 提示未知发布者时点「更多信息 → 仍要运行」（个人项目未购买代码签名证书）
+3. **开唠**：左侧有快捷提问；右上角书本图标打开 **45 维技能图鉴**（可按主题筛选、搜索、展开看 SKILL.md 原文）；输入栏可发图、可让英俊画图；会话记忆自动累积
+
+**Windows 桌面版界面：**
+
+<div align="center">
+  <img src="images/app-desktop.jpg" width="820" alt="陈英俊 Windows 桌面版 · 对话界面" />
+  <br/>
+  <sub>深墨金 · 流式对话 · 快捷提问 · 识图 / 生图 / 技能图鉴 / 接入设置</sub>
+  <br/><br/>
+  <img src="images/app-desktop-skill.jpg" width="820" alt="陈英俊 Windows 桌面版 · 45 维技能图鉴" />
+  <br/>
+  <sub>45 维技能图鉴：主题筛选 + 搜索 + 展开原文（按 SKILL.md 实读渲染）</sub>
+</div>
+
+> **平台与版本**：Android 8.0+ · Windows 10/11 (x64) · v4.2.0 · APK 约 9 MB / Windows zip 约 155 MB · 无内置对话 Key（识图生图内置免费引擎）。APP 本体为独立工程（源码不在本仓库）；本仓库托管其**官网落地页**、**安装包镜像与 Release**，并继续维护技能库。官网源码即根目录 [`index.html`](index.html) + [`assets/`](assets/) + [`images/`](images/)，设计体系说明见 [`docs/DESIGN.md`](docs/DESIGN.md)。
 
 ---
 
@@ -513,11 +548,19 @@ configs/
 ```
 awesome-chenhansheng-skill/
 │
-├── index.html                # 陈汉升 APP 官网（GitHub Pages 首页）
+├── index.html                # 官网 v4.2.0（GitHub Pages 首页 · 滚动叙事 + 45 维图鉴 + 12 组标定 + 在线试聊）
+├── assets/
+│   ├── css/site.css          # 官网样式（墨金 · Liquid Glass · 响应式；ui-ux-pro-max 设计体系）
+│   └── js/
+│       ├── skill-data.js     # 从 SKILL.md / text-tone-examples.md 抽取的 45 维 + 语气契约 + 12 组标定（约 57 KB）
+│       ├── skill-prompt.js   # 完整 SKILL.md 系统提示词（在线试聊用）
+│       └── site.js           # 交互：滚动叙事 / 图鉴 / 问答 / 在线试聊（DeepSeek 直连）
+├── docs/
+│   └── DESIGN.md             # ui-ux-pro-max 生成的设计体系（Luxury/Premium · Liquid Glass · 墨金）
 ├── favicon* / icon-* / apple-touch-icon.png   # 官网图标
 ├── .nojekyll                 # GitHub Pages 原样发布
 ├── download/
-│   └── ChenHanshen_v4.1.0.apk # 安卓安装包镜像（v4.1.0 · 9 MB）
+│   └── ChenHanshen_v4.2.0.apk # 安卓安装包镜像（v4.2.0 · 9 MB）
 │
 ├── SKILL.md                  # 技能主文件（772 行 · 58KB · 45 个维度）
 ├── README.md                 # 本文档（技能说明 + APP 官网/下载 + 全智能体配置指南）
@@ -538,11 +581,15 @@ awesome-chenhansheng-skill/
 │
 ├── references/
 │   ├── text-tone-atlas.md    # 句法、用词、语气切换与 AI 腔避雷
-│   └── text-tone-examples.md # 12 组跨场景合成文字语气标定样例
+│   ├── text-tone-examples.md # 12 组跨场景合成文字语气标定样例
+│   ├── humanizer.md          # 去 AI 味清单（中文聊天版 · 融合 blader/humanizer，已并入 SKILL.md 0.3）
+│   └── humanizer-upstream.md # blader/humanizer v5.0.2 原文（MIT · 26 类 AI 写作模式）
 │
 ├── images/
 │   ├── app-cover.jpg         # APP 官网封面 / og:image
-│   ├── app-screenshot.jpg    # APP 真机界面截图（官网）
+│   ├── app-screenshot.jpg    # Android 真机界面截图（官网）
+│   ├── app-desktop.jpg       # Windows 桌面版 · 对话界面（官网 / README）
+│   ├── app-desktop-skill.jpg # Windows 桌面版 · 45 维技能图鉴（README）
 │   ├── skill-cover.jpg       # 官网「开源技能库」展示图
 │   ├── cover.png             # 技能库封面 · 黄昏城市天际线
 │   ├── social-skills.png     # 为人处世 · 中式饭局
@@ -559,6 +606,8 @@ awesome-chenhansheng-skill/
 ```
 
 三张主题配图已使用本地 ComfyUI + Qwen-Image-2.1 重新生成，统一为柔和水彩轻小说风格；主封面保持原图。
+
+> 🪟 **Windows 版**为 Electron 45 独立工程，以打包好的 zip 通过本仓库 Release 发布（源码暂未随本仓库公开）；其内嵌的完整 SKILL.md 即本仓库 [`SKILL.md`](SKILL.md)，45 维数据由同一份 SKILL.md 抽取，知识库 / 提示词与 Android 版同源。官网 `assets/js/skill-data.js`、`skill-prompt.js` 由构建脚本从 `SKILL.md` 与 `references/text-tone-examples.md` 生成，源码见 [`assets/js/`](assets/js/)。
 
 ---
 
@@ -615,6 +664,8 @@ awesome-chenhansheng-skill/
 **致谢**
 - 原作：柳岸花又明，《我真没想重生啊》
 - 角色：陈汉升、萧容鱼、沈幼楚、王梓博、郭中云 等
+- 去 AI 味规则：[blader/humanizer](https://github.com/blader/humanizer)（MIT · v5.0.2，基于 Wikipedia「Signs of AI writing」），已中文化改写并嵌入 `SKILL.md` 0.3 与 App / 桌面 / 网页系统提示词；原文见 [`references/humanizer-upstream.md`](references/humanizer-upstream.md)
+- 设计体系：[ui-ux-pro-max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)（用于官网 v4.2.0 的 Luxury / Liquid Glass / 墨金视觉与滚动叙事结构，见 [`docs/DESIGN.md`](docs/DESIGN.md)）
 
 **免责声明**
 1. 本项目为文学角色行为分析，**不构成现实生活中的行为指导**
